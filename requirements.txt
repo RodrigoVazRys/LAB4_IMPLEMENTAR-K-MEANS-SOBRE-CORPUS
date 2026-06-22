@@ -1,0 +1,18 @@
+pandas>=2.0.0
+nltk>=3.8.1
+spacy>=3.7.0
+scikit-learn>=1.4.0
+jupyterlab>=4.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# ── Nota de dependencias ──────────────────────────────────────────────────────
+# numpy    : construcción de la matriz TF-IDF densa y operaciones vectoriales
+# matplotlib: gráficas de codo y silueta
+#
+# scikit-learn se incluye ÚNICAMENTE para el coeficiente de silueta (métrica),
+# que las reglas del profesor permiten usar.
+# El algoritmo K-Means está implementado desde cero con NumPy.
+#
+# spaCy no se usa directamente en este Lab (el corpus ya está tokenizado),
+# pero se incluye por coherencia con el entorno de los Labs anteriores.
